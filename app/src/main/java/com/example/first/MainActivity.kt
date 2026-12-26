@@ -1,4 +1,4 @@
-package com.example.nproject
+package com.example.first
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
